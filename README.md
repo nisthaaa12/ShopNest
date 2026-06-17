@@ -17,7 +17,7 @@
 
 ---
 
-## 🚀 Quick Start / Local Development Guide
+## 🚀 Quick Start
 
 The workspace is configured beautifully using a monorepo-friendly setup with `concurrently`, enabling you to start everything from the very root folder.
 
